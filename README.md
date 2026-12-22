@@ -73,4 +73,4 @@ The company was making sales, but profit was low. Many orders were returned and 
 
 ## 👤 Author
 
-**Abdulwahab** · [LinkedIn](https://www.linkedin.com/in/abdulwahab-space) · abdulwahab.space@gmail.com
+**Abdulwahab** · [LinkedIn](linkedin.com/in/abdulwahab-space) · abdulwahab.space@gmail.com
