@@ -72,5 +72,4 @@ The company was making sales, but profit was low. Many orders were returned and 
 - 📈 Power BI file: `Power Bi Project.pbix` (in this repo)
 
 ## 👤 Author
-
-**Abdulwahab** · [LinkedIn](linkedin.com/in/abdulwahab-space) · abdulwahab.space@gmail.com
+**Abdulwahab** · [LinkedIn](https://www.linkedin.com/in/abdulwahab-space) · abdulwahab.space@gmail.com
